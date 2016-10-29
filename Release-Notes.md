@@ -6,12 +6,12 @@
 ###Oct 28, 2016 
 * Added "Launch when Mac starts up" option.
 
-#R1.2
+#R1.2 | [Download](https://github.com/PauliusVindzigelskis/Network-Switcher/files/556926/Network.Switcher.app.zip)
 ###Oct 27, 2016 
 * Updated main icon;
 * Added alternative icon for highlighted status;
 * Optimized for black status bar mode.
 
-#R1.1
+#R1.1 | [Download](https://github.com/PauliusVindzigelskis/Network-Switcher/files/530453/Network.Switcher.app.zip)
 ###Sep 11, 2015
 * Original release
