@@ -1,1 +1,1 @@
-No wiki
+[Release Notes](https://github.com/PauliusVindzigelskis/Network-Switcher/wiki/Release-Notes)
