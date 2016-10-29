@@ -1,4 +1,8 @@
-#R1.30.0
+#[R1.30.1](https://github.com/PauliusVindzigelskis/Network-Switcher/files/559705/Network.Switcher1.30.1.zip)
+###Oct 28, 2016 
+* Added "Launch when Mac starts up" option.
+
+#[R1.30.0](https://github.com/PauliusVindzigelskis/Network-Switcher/files/559689/Network.Switcher.zip)
 ###Oct 28, 2016 
 * Added "Launch when Mac starts up" option.
 
