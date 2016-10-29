@@ -1,3 +1,7 @@
+#R1.X
+###Up next
+* Updated Credits section;
+
 #R1.30.1 | [Download](https://github.com/PauliusVindzigelskis/Network-Switcher/files/559705/Network.Switcher1.30.1.zip)
 ###Oct 28, 2016 
 * Fixed issue with credits freezing when app was launched automatically after login.
