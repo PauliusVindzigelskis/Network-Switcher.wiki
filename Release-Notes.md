@@ -1,6 +1,9 @@
 #R1.X
 ###Up next
-* Updated Credits section;
+
+#R1.30.2 | [Download](https://github.com/PauliusVindzigelskis/Network-Switcher/files/560576/Network.Switcher1.30.2.zip)
+###Oct 28, 2016 
+* Credits make sense. A little.
 
 #R1.30.1 | [Download](https://github.com/PauliusVindzigelskis/Network-Switcher/files/559705/Network.Switcher1.30.1.zip)
 ###Oct 28, 2016 
